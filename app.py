@@ -9,7 +9,7 @@ st.write("An interactive dashboard to explore coffee shop sales.")
 
 df = pd.read_excel("Coffee Shop Sales.xlsx", engine="openpyxl")
 
-df["Revenue"] = df["Revenue"].astype(float)
+df["Revenue"] = df["transaction_qty"] * df["unit_price"]
 df["transaction_date"] = pd.to_datetime(df["transaction_date"])
 
 st.sidebar.header("Filters")
