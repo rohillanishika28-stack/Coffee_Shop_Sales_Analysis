@@ -7,7 +7,7 @@ st.set_page_config(page_title="Coffee Shop Sales Dashboard", layout="wide")
 st.title("☕ Coffee Shop Sales Analysis")
 st.write("An interactive dashboard to explore coffee shop sales.")
 
-df = pd.read_csv("Coffee Shop Sales.csv")
+df = pd.read_csv("Coffee Shop Sales.xlsx")
 
 df["Revenue"] = df["Revenue"].astype(float)
 df["transaction_date"] = pd.to_datetime(df["transaction_date"])
